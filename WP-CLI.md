@@ -6,4 +6,4 @@ You can run one-off commands like this:
 For easier handling there are shell (*nix) and batch (Windows) scripts in the build directory to call WP CLI directly: 
 
 Windows: `.\build\wpcli.bat core download --path='./public'`   
-Shell: Windows: `.\build\wpcli.sh core download --path='./public'` 
+Shell: `.\build\wpcli.sh core download --path='./public'` 
